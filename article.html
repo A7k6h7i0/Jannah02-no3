@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The AI revolution is rewriting how every industry works in 2026 — NewsHub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <div class="loader-logo">News<span>Hub</span></div>
+        </div>
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span class="top-date"><i class="far fa-calendar-alt"></i> <span id="todayDate">Loading...</span></span>
+                <span class="top-weather"><i class="fas fa-cloud-sun"></i> New York 24°C</span>
+            </div>
+            <div class="top-bar-center">
+                <div class="ticker">
+                    <span class="ticker-label"><i class="fas fa-bolt"></i> Breaking</span>
+                    <div class="ticker-wrap">
+                        <ul class="ticker-list">
+                            <li>Markets hit record high as tech rally extends into a fourth week</li>
+                            <li>Climate summit ends with a historic pledge from 47 nations</li>
+                            <li>NASA confirms second water plume on Europa, mission expanded</li>
+                            <li>Champions League final to be hosted in Istanbul next June</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                <span class="logo-text">News<span>Hub</span></span>
+            </a>
+            <a href="#" class="header-banner">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="Advertisement" />
+            </a>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container nav-inner">
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li class="has-dropdown"><a href="category.html">Politics <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">World</a></li><li><a href="category.html">Elections</a></li><li><a href="category.html">Policy</a></li></ul>
+                </li>
+                <li class="has-dropdown"><a href="category.html">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">Markets</a></li><li><a href="category.html">Startups</a></li><li><a href="category.html">Economy</a></li></ul>
+                </li>
+                <li><a href="category.html">Technology</a></li>
+                <li><a href="category.html">Sports</a></li>
+                <li><a href="category.html">Entertainment</a></li>
+                <li><a href="category.html">Lifestyle</a></li>
+                <li><a href="category.html">Travel</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn theme-btn" id="themeBtn"><i class="fas fa-moon"></i></button>
+                <a href="#" class="icon-btn subscribe-btn"><i class="far fa-bell"></i> Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <h2>What are you looking for?</h2>
+            <form>
+                <input type="text" placeholder="Type keywords and hit enter..." />
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ARTICLE HERO -->
+    <section class="article-hero" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80');">
+        <div class="article-hero-overlay"></div>
+        <div class="article-hero-content">
+            <span class="badge badge-tech" data-aos="fade-down">Technology</span>
+            <h1 data-aos="fade-up">The AI revolution is rewriting how every industry works in 2026</h1>
+            <div class="article-meta-bar" data-aos="fade-up" data-aos-delay="100">
+                <span><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="">James Carter</span>
+                <span><i class="far fa-calendar"></i> Jun 2, 2026</span>
+                <span><i class="far fa-clock"></i> 12 min read</span>
+                <span><i class="far fa-comment"></i> 412 comments</span>
+                <span><i class="far fa-eye"></i> 24.6K views</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARTICLE BODY -->
+    <section class="article-body-section">
+        <div class="container article-body-grid">
+
+            <div>
+                <article class="article-body" data-aos="fade-up">
+                    <p class="lead">From hospital floors to logistics warehouses, intelligent agents are quietly replacing the legacy workflows that have run businesses for decades. We spent six months talking to the operators, engineers and executives at the front of this shift to find out what's actually changing — and what's still hype.</p>
+
+                    <p>When the first wave of generative AI tools landed in 2023, most companies treated them as creative novelties — useful for drafting marketing copy or summarizing emails, but rarely close to the heart of operations. Three years later, that calculation has flipped almost completely.</p>
+
+                    <p>The change is not, as many predicted, a single dramatic moment. There has been no global rollout, no big-bang upgrade. Instead, it has happened the way most major technology shifts happen: quietly, in small departments, by patient people swapping one routine task at a time for something new.</p>
+
+                    <h2>A different kind of automation</h2>
+
+                    <p>What sets this wave apart from previous automation booms is the kind of work that can now be handed off. Robotic process automation, the dominant approach of the 2010s, could only handle tasks that were already perfectly structured. The new generation of multi-step agents can plan, read documents, ask clarifying questions and recover from their own mistakes — all without bespoke engineering.</p>
+
+                    <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1200&q=80" alt="Inside a modern operations room" />
+
+                    <blockquote>"The most surprising thing isn't what these systems can do on their own. It's how naturally they fit into existing teams once people stop thinking of them as software."</blockquote>
+
+                    <h3>What companies are actually doing</h3>
+
+                    <p>Across more than 60 conversations, a small number of patterns kept showing up. Companies that are seeing real productivity gains tend to share three habits:</p>
+
+                    <ul>
+                        <li><strong>They start narrow.</strong> Instead of building a "universal copilot," they pick one stubborn, well-understood process and rebuild it from scratch.</li>
+                        <li><strong>They keep humans in the loop early on.</strong> The teams that move fastest are the ones that review every agent action for the first weeks, not the last.</li>
+                        <li><strong>They measure outcomes, not output.</strong> Counting how many tickets an agent closes is meaningless if customer satisfaction drops. Everyone now has a dashboard for both.</li>
+                    </ul>
+
+                    <h3>The jobs that are changing first</h3>
+
+                    <p>Customer support, internal IT helpdesks and finance ops are the early test beds — not because the work is simple, but because the work is well-documented. Roles built around reading a long document and then writing a short one are particularly exposed: contract review, claims processing, compliance checks, and onboarding.</p>
+
+                    <p>Interestingly, the people doing those jobs aren't disappearing — they're being asked to supervise five times as much throughput. The skill being rewarded is no longer the ability to do the task; it's the ability to recognize when the agent is about to do something wrong.</p>
+
+                    <h2>What comes next</h2>
+
+                    <p>The next 12 months will likely be defined by the messy middle. Companies that committed to AI projects in 2024 are now in production. The honeymoon is over, the easy wins are taken, and the harder questions — about responsibility, oversight, and what to do with the people whose jobs have changed — are arriving all at once.</p>
+
+                    <p>If you talk to the operators leading this work, they'll tell you the same thing in almost identical words: this isn't really about technology any more. It's about how organizations choose to use it.</p>
+
+                    <div class="article-tags">
+                        <strong>Tags:</strong>
+                        <a href="#">AI</a>
+                        <a href="#">Automation</a>
+                        <a href="#">Future of Work</a>
+                        <a href="#">Enterprise</a>
+                        <a href="#">Productivity</a>
+                    </div>
+
+                    <div class="share-bar">
+                        <strong>Share:</strong>
+                        <a href="#" class="share-fb"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="share-tw"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="share-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                        <a href="#" class="share-li"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                        <a href="#" class="share-tg"><i class="fab fa-telegram-plane"></i> Telegram</a>
+                    </div>
+                </article>
+
+                <!-- Author Box -->
+                <div class="author-box" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="James Carter" />
+                    <div>
+                        <h4>James Carter</h4>
+                        <span class="author-role">Senior Technology Correspondent</span>
+                        <p>James has covered the technology beat for over a decade, with a focus on the intersection of AI, infrastructure and the people who build them. He previously led the enterprise desk at a major US daily.</p>
+                        <div class="author-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Related Posts -->
+                <section class="related-posts">
+                    <div class="section-header" data-aos="fade-right">
+                        <h2><span class="bar"></span> Related Stories</h2>
+                    </div>
+                    <div class="related-grid">
+                        <article class="post-card" data-aos="fade-up">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80" alt="" />
+                                <span class="post-badge badge-tech">AI</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta"><span><i class="far fa-calendar"></i> Jun 1, 2026</span></div>
+                                <h3><a href="article.html">Why "small models" suddenly beat the giants on real-world tasks</a></h3>
+                            </div>
+                        </article>
+                        <article class="post-card" data-aos="fade-up" data-aos-delay="100">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=80" alt="" />
+                                <span class="post-badge badge-tech">Quantum</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta"><span><i class="far fa-calendar"></i> May 31, 2026</span></div>
+                                <h3><a href="article.html">Quantum chips just crossed an unexpected threshold</a></h3>
+                            </div>
+                        </article>
+                        <article class="post-card" data-aos="fade-up" data-aos-delay="200">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=700&q=80" alt="" />
+                                <span class="post-badge badge-tech">Hardware</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta"><span><i class="far fa-calendar"></i> May 29, 2026</span></div>
+                                <h3><a href="article.html">Smart glasses are finally invisible — and they actually work</a></h3>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Comments -->
+                <section class="comments-section" data-aos="fade-up">
+                    <div class="section-header">
+                        <h2><span class="bar"></span> 3 Comments</h2>
+                    </div>
+                    <div class="comment">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=70" alt="" />
+                        <div>
+                            <div class="comment-head">
+                                <h5>Priya Sharma</h5>
+                                <small>2 hours ago</small>
+                            </div>
+                            <p>Great piece — the bit about "supervising five times the throughput" matches exactly what we're seeing in our ops team. People who can spot a bad answer in two seconds are now the highest paid on the floor.</p>
+                            <a href="#" class="reply-btn"><i class="fas fa-reply"></i> Reply</a>
+                        </div>
+                    </div>
+                    <div class="comment reply">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=70" alt="" />
+                        <div>
+                            <div class="comment-head">
+                                <h5>Daniel Reyes</h5>
+                                <small>1 hour ago</small>
+                            </div>
+                            <p>Same here. The hardest part has been re-writing job descriptions to reflect that.</p>
+                            <a href="#" class="reply-btn"><i class="fas fa-reply"></i> Reply</a>
+                        </div>
+                    </div>
+                    <div class="comment">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="" />
+                        <div>
+                            <div class="comment-head">
+                                <h5>Aiko Tanaka</h5>
+                                <small>40 min ago</small>
+                            </div>
+                            <p>Curious if any of the companies you interviewed had to roll back a deployment. Would love a follow-up piece on what didn't work.</p>
+                            <a href="#" class="reply-btn"><i class="fas fa-reply"></i> Reply</a>
+                        </div>
+                    </div>
+
+                    <!-- Comment form -->
+                    <div class="comment-form">
+                        <h3>Leave a Comment</h3>
+                        <form>
+                            <div class="form-row">
+                                <input type="text" placeholder="Your name *" required />
+                                <input type="email" placeholder="Your email *" required />
+                            </div>
+                            <input type="text" placeholder="Website (optional)" />
+                            <textarea placeholder="Write your comment..." required></textarea>
+                            <button type="submit" class="btn btn-primary">Post Comment <i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="widget widget-author" data-aos="fade-left">
+                    <h3 class="widget-title"><span class="bar"></span> About Author</h3>
+                    <div class="author-card">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="" />
+                        <h4>James Carter</h4>
+                        <span>Senior Tech Correspondent</span>
+                        <p>Covering the people, products and platforms shaping the next decade of computing.</p>
+                        <div class="author-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="widget widget-tabs" data-aos="fade-left" data-aos-delay="100">
+                    <h3 class="widget-title"><span class="bar"></span> Trending</h3>
+                    <div class="tabs-head">
+                        <button class="tab-btn active" data-tab="popular3">Popular</button>
+                        <button class="tab-btn" data-tab="recent3">Recent</button>
+                    </div>
+                    <div class="tabs-body">
+                        <div class="tab-pane active" id="popular3">
+                            <ol class="rank-list">
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The climate accord — what it actually means</h5><small>1.9K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>How a tiny club outsmarted the giants</h5><small>1.4K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Markets at record high</h5><small>1.1K views</small></div></a></li>
+                            </ol>
+                        </div>
+                        <div class="tab-pane" id="recent3">
+                            <ol class="rank-list">
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The morning routine experts actually keep</h5><small>20 min ago</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>10 hidden travel destinations for 2026</h5><small>1 hour ago</small></div></a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="widget widget-ad" data-aos="fade-left" data-aos-delay="150">
+                    <a href="#">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <span class="ad-label">Advertisement</span>
+                    </a>
+                </div>
+
+                <div class="widget widget-newsletter" data-aos="fade-left" data-aos-delay="200">
+                    <div class="newsletter-icon"><i class="far fa-envelope-open"></i></div>
+                    <h3>Stay in the loop</h3>
+                    <p>Get the day's biggest stories every morning.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" required />
+                        <button type="submit">Subscribe <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo logo-light">
+                    <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                    <span class="logo-text">News<span>Hub</span></span>
+                </a>
+                <p>NewsHub is a modern independent newsroom delivering trusted reporting on the stories that shape our world.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Sections</h4>
+                <ul>
+                    <li><a href="category.html">Politics</a></li>
+                    <li><a href="category.html">Business</a></li>
+                    <li><a href="category.html">Technology</a></li>
+                    <li><a href="category.html">Sports</a></li>
+                    <li><a href="category.html">Entertainment</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Advertise</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Recent Posts</h4>
+                <ul class="footer-posts">
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">The AI revolution is rewriting industries</a><small>Jun 2, 2026</small></div></li>
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">Historic climate accord signed</a><small>Jun 1, 2026</small></div></li>
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">Champions League final delivers chaos</a><small>May 31, 2026</small></div></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 NewsHub Media. All rights reserved.</p>
+                <ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Cookies</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

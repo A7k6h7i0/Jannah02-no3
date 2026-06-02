@@ -1,0 +1,260 @@
+/* ============================================
+   NewsHub — Responsive Stylesheet
+============================================ */
+
+/* ===== LARGE DESKTOP (≤1280px) ===== */
+@media (max-width: 1280px) {
+    .container { padding: 0 20px; }
+    .header-banner { max-width: 600px; }
+    .header-banner img { height: 80px; }
+}
+
+/* ===== DESKTOP (≤1100px) ===== */
+@media (max-width: 1100px) {
+    .content-grid { grid-template-columns: 1fr 300px; gap: 36px; }
+    .article-body-grid { grid-template-columns: 1fr 300px; gap: 36px; }
+    .hero-slider { height: 480px; }
+    .hero-content h1 { font-size: 28px; }
+    .team-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ===== TABLET LANDSCAPE (≤992px) ===== */
+@media (max-width: 992px) {
+    .top-bar-inner { grid-template-columns: 1fr auto; gap: 16px; }
+    .top-bar-center { display: none; }
+
+    .header-inner { grid-template-columns: 1fr; gap: 20px; justify-items: center; text-align: center; }
+    .header-banner { max-width: 100%; }
+
+    /* mobile nav */
+    .nav-inner { flex-wrap: wrap; }
+    .nav-toggle { display: inline-flex; order: 0; }
+    .nav-actions { order: 1; margin-left: auto; }
+    .nav-menu {
+        order: 2; flex-basis: 100%;
+        flex-direction: column; align-items: stretch;
+        background: var(--bg-alt);
+        max-height: 0; overflow: hidden;
+        transition: max-height .5s ease;
+        gap: 0;
+    }
+    .nav-menu.open { max-height: 800px; padding: 10px 0 14px; border-top: 1px solid var(--border); margin-top: 8px; }
+    .nav-menu > li > a {
+        padding: 14px 18px;
+        border-bottom: 1px solid var(--border);
+        justify-content: space-between;
+    }
+    .nav-menu > li > a::after { display: none; }
+    .nav-menu > li:last-child > a { border-bottom: 0; }
+    .has-dropdown .dropdown {
+        position: static;
+        opacity: 1; visibility: visible;
+        transform: none;
+        max-height: 0; overflow: hidden;
+        box-shadow: none; border: 0;
+        background: var(--bg-soft);
+        padding: 0;
+        transition: max-height .4s ease;
+    }
+    .has-dropdown.open .dropdown { max-height: 400px; padding: 8px 0; }
+    .has-dropdown > a i.fa-chevron-down { transition: transform var(--transition); }
+    .has-dropdown.open > a i.fa-chevron-down { transform: rotate(180deg); }
+    .subscribe-btn span, .subscribe-btn { display: inline-flex; }
+
+    /* hero */
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-side { grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr; }
+    .hero-side-card { min-height: 200px; }
+
+    /* content */
+    .content-grid { grid-template-columns: 1fr; gap: 50px; }
+    .sidebar { position: static; }
+    .article-body-grid { grid-template-columns: 1fr; gap: 50px; }
+
+    /* zones */
+    .zone-grid { grid-template-columns: 1fr; gap: 22px; }
+    .sports-grid { grid-template-columns: repeat(2, 1fr); }
+    .related-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* mosaic */
+    .mosaic-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 180px);
+    }
+    .m1 { grid-column: 1 / 3; grid-row: 1; }
+    .m2 { grid-column: 1; grid-row: 2; }
+    .m3 { grid-column: 2; grid-row: 2; }
+    .m4 { grid-column: 1; grid-row: 3; }
+    .m5 { grid-column: 2; grid-row: 3; }
+
+    /* about */
+    .about-intro-grid { grid-template-columns: 1fr; gap: 30px; }
+    .team-grid { grid-template-columns: repeat(3, 1fr); }
+    .values-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* contact */
+    .contact-grid { grid-template-columns: 1fr; }
+
+    /* insta */
+    .insta-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ===== TABLET (≤768px) ===== */
+@media (max-width: 768px) {
+    body { font-size: 14.5px; }
+
+    .top-bar-left { gap: 12px; }
+    .top-weather { display: none; }
+
+    .logo { font-size: 30px; }
+    .logo-mark { width: 44px; height: 44px; font-size: 19px; }
+
+    /* hero */
+    .hero-section { padding: 22px 0; }
+    .hero-slider { height: 420px; }
+    .hero-slide { padding: 30px 24px; }
+    .hero-content h1 { font-size: 22px; }
+    .hero-content p { font-size: 14px; }
+    .hero-meta { gap: 14px; font-size: 12px; }
+    .hero-side { grid-template-columns: 1fr; }
+
+    /* stats */
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .stat-item { padding: 14px; }
+    .stat-item i { width: 50px; height: 50px; font-size: 24px; }
+    .stat-item h3 { font-size: 22px; }
+
+    /* content */
+    .main-content { padding: 40px 0; }
+    .section { margin-bottom: 44px; }
+    .section-header h2 { font-size: 20px; }
+    .post-grid-2 { grid-template-columns: 1fr; }
+    .post-large h2 { font-size: 22px; }
+    .post-large .post-body { padding: 22px; }
+
+    /* zones */
+    .block-zone { padding: 22px 18px; }
+    .block-zone-header h2 { font-size: 18px; }
+    .zone-feature h3 { font-size: 19px; }
+    .sports-grid { grid-template-columns: 1fr; }
+    .two-col-zones { grid-template-columns: 1fr; gap: 30px; }
+
+    /* video */
+    .video-bg { min-height: 340px; padding: 40px 24px; }
+    .video-play { width: 70px; height: 70px; font-size: 22px; }
+
+    /* mosaic */
+    .mosaic-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 200px);
+    }
+    .m1, .m2, .m3, .m4, .m5 { grid-column: 1; }
+    .m1 { grid-row: 1; }
+    .m2 { grid-row: 2; }
+    .m3 { grid-row: 3; }
+    .m4 { grid-row: 4; }
+    .m5 { grid-row: 5; }
+    .mosaic-item h3 { font-size: 18px; }
+
+    /* article */
+    .article-hero { min-height: 380px; padding: 40px 0; }
+    .article-body { padding: 26px 22px; }
+    .article-body p { font-size: 15px; }
+    .article-body h2 { font-size: 22px; }
+    .author-box { flex-direction: column; text-align: center; gap: 14px; padding: 22px; }
+    .form-row { grid-template-columns: 1fr; }
+
+    /* about */
+    .about-intro { padding: 50px 0; }
+    .about-intro-text h2 { font-size: 28px; }
+    .values-section, .team-section { padding: 50px 0; }
+    .values-grid { grid-template-columns: 1fr; }
+    .team-grid { grid-template-columns: repeat(2, 1fr); }
+    .cta-banner h2 { font-size: 26px; }
+
+    /* contact */
+    .contact-section { padding: 50px 0; }
+    .contact-form .form-row { grid-template-columns: 1fr; }
+    .contact-form-wrap { padding: 24px; }
+
+    /* footer */
+    .site-footer { padding: 50px 0 0; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; padding-bottom: 30px; }
+    .footer-bottom-inner { justify-content: center; text-align: center; }
+    .footer-bottom-inner ul { justify-content: center; }
+
+    /* insta */
+    .insta-grid { grid-template-columns: repeat(3, 1fr); }
+    .insta-header h2 { font-size: 24px; }
+
+    .related-grid { grid-template-columns: 1fr; }
+    .cat-filters { gap: 6px; }
+    .filter-btn { padding: 8px 14px; font-size: 12px; }
+}
+
+/* ===== MOBILE (≤480px) ===== */
+@media (max-width: 480px) {
+    .container { padding: 0 16px; }
+    .top-bar { font-size: 11.5px; }
+    .top-bar-inner { height: auto; padding: 8px 0; flex-wrap: wrap; }
+    .top-socials a { width: 22px; height: 22px; font-size: 11px; }
+
+    .logo { font-size: 26px; }
+    .logo-mark { width: 40px; height: 40px; font-size: 17px; }
+
+    .subscribe-btn {
+        padding: 0 12px; font-size: 12px;
+    }
+    .icon-btn { width: 36px; height: 36px; font-size: 14px; }
+
+    .hero-slider { height: 360px; }
+    .hero-content h1 { font-size: 18px; }
+    .hero-meta { gap: 10px; }
+    .hero-meta span:nth-child(3) { display: none; }
+    .hero-slider .swiper-button-next,
+    .hero-slider .swiper-button-prev { width: 38px; height: 38px; }
+    .hero-slider .swiper-button-next::after,
+    .hero-slider .swiper-button-prev::after { font-size: 14px; }
+
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .stat-item { flex-direction: column; text-align: center; gap: 10px; }
+
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-col { text-align: center; }
+    .footer-col h4::after { left: 50%; transform: translateX(-50%); }
+    .footer-socials { justify-content: center; }
+    .footer-col ul li a { justify-content: center; }
+    .footer-posts li { text-align: left; }
+
+    .insta-grid { grid-template-columns: repeat(2, 1fr); }
+
+    .article-meta-bar {
+        flex-direction: column;
+        gap: 6px;
+        padding: 12px 18px;
+        border-radius: 16px;
+    }
+
+    .share-bar { flex-direction: column; align-items: flex-start; }
+    .share-bar a { flex: 1; justify-content: center; width: 100%; }
+
+    .pagination a, .pagination span { width: 38px; height: 38px; font-size: 13px; }
+
+    .to-top { right: 16px; bottom: 16px; width: 42px; height: 42px; }
+}
+
+/* ===== SMALL MOBILE (≤360px) ===== */
+@media (max-width: 360px) {
+    .hero-slider { height: 320px; }
+    .hero-content h1 { font-size: 16px; }
+    .btn { padding: 12px 20px; font-size: 12.5px; }
+    .stat-item h3 { font-size: 18px; }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}

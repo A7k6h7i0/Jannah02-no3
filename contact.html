@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — NewsHub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <div class="loader-logo">News<span>Hub</span></div>
+        </div>
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span class="top-date"><i class="far fa-calendar-alt"></i> <span id="todayDate">Loading...</span></span>
+                <span class="top-weather"><i class="fas fa-cloud-sun"></i> New York 24°C</span>
+            </div>
+            <div class="top-bar-center">
+                <div class="ticker">
+                    <span class="ticker-label"><i class="fas fa-bolt"></i> Breaking</span>
+                    <div class="ticker-wrap">
+                        <ul class="ticker-list">
+                            <li>Markets hit record high as tech rally extends into a fourth week</li>
+                            <li>Climate summit ends with a historic pledge from 47 nations</li>
+                            <li>NASA confirms second water plume on Europa, mission expanded</li>
+                            <li>Champions League final to be hosted in Istanbul next June</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                <span class="logo-text">News<span>Hub</span></span>
+            </a>
+            <a href="#" class="header-banner">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="Advertisement" />
+            </a>
+        </div>
+    </header>
+
+    <nav class="main-nav" id="mainNav">
+        <div class="container nav-inner">
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li class="has-dropdown"><a href="category.html">Politics <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">World</a></li><li><a href="category.html">Elections</a></li></ul>
+                </li>
+                <li class="has-dropdown"><a href="category.html">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">Markets</a></li><li><a href="category.html">Startups</a></li></ul>
+                </li>
+                <li><a href="category.html">Technology</a></li>
+                <li><a href="category.html">Sports</a></li>
+                <li><a href="category.html">Entertainment</a></li>
+                <li><a href="category.html">Lifestyle</a></li>
+                <li><a href="category.html">Travel</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn theme-btn" id="themeBtn"><i class="fas fa-moon"></i></button>
+                <a href="#" class="icon-btn subscribe-btn"><i class="far fa-bell"></i> Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <h2>What are you looking for?</h2>
+            <form>
+                <input type="text" placeholder="Type keywords and hit enter..." />
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-aos="fade-up">Get in Touch</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Have a tip, a question, a correction, or just want to say hello? We'd love to hear from you.</p>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div data-aos="fade-right">
+                    <span style="color:var(--primary); font-weight:700; text-transform:uppercase; letter-spacing:.8px; font-size:13px;">Reach out</span>
+                    <h2 style="font-size:32px; margin:6px 0 12px;">We're here to help</h2>
+                    <p style="color:var(--text-soft); margin-bottom:14px;">Pick the option that fits best — we read every message and reply within one business day.</p>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Our Office</h4>
+                                <p>425 Madison Avenue, Floor 12<br/>New York, NY 10017, USA</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@newshub.example<br/>tips@newshub.example</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (212) 555-0142<br/>Mon - Fri, 9am - 6pm EST</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-comments"></i></div>
+                            <div>
+                                <h4>Press Inquiries</h4>
+                                <p>press@newshub.example<br/>Replies within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap" data-aos="fade-left">
+                    <h3>Send us a message</h3>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your full name *" required />
+                            <input type="email" placeholder="Your email address *" required />
+                        </div>
+                        <div class="form-row">
+                            <input type="text" placeholder="Phone number (optional)" />
+                            <select required>
+                                <option value="">Choose a topic *</option>
+                                <option>General inquiry</option>
+                                <option>News tip</option>
+                                <option>Press / interview request</option>
+                                <option>Advertising</option>
+                                <option>Careers</option>
+                                <option>Corrections</option>
+                            </select>
+                        </div>
+                        <input type="text" placeholder="Subject *" required />
+                        <textarea placeholder="Tell us how we can help..." required></textarea>
+                        <label style="display:flex; align-items:center; gap:8px; font-size:13px; color:var(--text-soft);">
+                            <input type="checkbox" required style="width:auto;" /> I agree to the privacy policy and consent to being contacted.
+                        </label>
+                        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-wrap" data-aos="fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.067444717407!2d-73.9776!3d40.7585!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzMwLjYiTiA3M8KwNTgnMzkuNCJX!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2 data-aos="fade-up">Want to write for us?</h2>
+            <p data-aos="fade-up" data-aos-delay="100">We're always looking for sharp reporters, photographers and contributors. Tell us what you'd like to cover.</p>
+            <a href="#" class="btn" data-aos="fade-up" data-aos-delay="200">View Open Roles <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo logo-light">
+                    <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                    <span class="logo-text">News<span>Hub</span></span>
+                </a>
+                <p>NewsHub is a modern independent newsroom delivering trusted reporting on the stories that shape our world.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Sections</h4>
+                <ul>
+                    <li><a href="category.html">Politics</a></li>
+                    <li><a href="category.html">Business</a></li>
+                    <li><a href="category.html">Technology</a></li>
+                    <li><a href="category.html">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Advertise</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Recent Posts</h4>
+                <ul class="footer-posts">
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">The AI revolution is rewriting industries</a><small>Jun 2, 2026</small></div></li>
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">Historic climate accord signed</a><small>Jun 1, 2026</small></div></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 NewsHub Media. All rights reserved.</p>
+                <ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Cookies</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

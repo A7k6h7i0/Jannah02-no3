@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — NewsHub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <div class="loader-logo">News<span>Hub</span></div>
+        </div>
+    </div>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span class="top-date"><i class="far fa-calendar-alt"></i> <span id="todayDate">Loading...</span></span>
+                <span class="top-weather"><i class="fas fa-cloud-sun"></i> New York 24°C</span>
+            </div>
+            <div class="top-bar-center">
+                <div class="ticker">
+                    <span class="ticker-label"><i class="fas fa-bolt"></i> Breaking</span>
+                    <div class="ticker-wrap">
+                        <ul class="ticker-list">
+                            <li>Markets hit record high as tech rally extends into a fourth week</li>
+                            <li>Climate summit ends with a historic pledge from 47 nations</li>
+                            <li>NASA confirms second water plume on Europa, mission expanded</li>
+                            <li>Champions League final to be hosted in Istanbul next June</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                <span class="logo-text">News<span>Hub</span></span>
+            </a>
+            <a href="#" class="header-banner">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="Advertisement" />
+            </a>
+        </div>
+    </header>
+
+    <nav class="main-nav" id="mainNav">
+        <div class="container nav-inner">
+            <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li class="has-dropdown"><a href="category.html">Politics <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">World</a></li><li><a href="category.html">Elections</a></li></ul>
+                </li>
+                <li class="has-dropdown"><a href="category.html">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown"><li><a href="category.html">Markets</a></li><li><a href="category.html">Startups</a></li></ul>
+                </li>
+                <li><a href="category.html">Technology</a></li>
+                <li><a href="category.html">Sports</a></li>
+                <li><a href="category.html">Entertainment</a></li>
+                <li><a href="category.html">Lifestyle</a></li>
+                <li><a href="category.html">Travel</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn theme-btn" id="themeBtn"><i class="fas fa-moon"></i></button>
+                <a href="#" class="icon-btn subscribe-btn"><i class="far fa-bell"></i> Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <h2>What are you looking for?</h2>
+            <form>
+                <input type="text" placeholder="Type keywords and hit enter..." />
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-aos="fade-up">About NewsHub</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Independent journalism for a connected world — built by reporters, for readers.</p>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="200">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>About Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="about-intro">
+        <div class="container about-intro-grid">
+            <div class="about-intro-img" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80" alt="Newsroom" />
+                <div class="about-badge">
+                    <strong>14+</strong>
+                    <span>Years of journalism</span>
+                </div>
+            </div>
+            <div class="about-intro-text" data-aos="fade-left">
+                <span class="sub">Our Story</span>
+                <h2>A newsroom built around readers, not algorithms.</h2>
+                <p>NewsHub began in a single rented office in 2012 with a handful of reporters and one stubborn idea — that careful, well-reported journalism still has an audience hungry for it. Fourteen years later we're a fully independent newsroom with bureaus in five countries and a community of more than two million readers a month.</p>
+                <p>We cover the stories that matter: politics, business, technology, climate, culture and sport. We do it without hidden owners, without ad-driven editorial decisions, and without the chase for outrage that defines so much of today's media landscape.</p>
+                <p>Most of all, we do it because we believe that an informed public is a more powerful one — and that the role of the press, done well, is still one of the most important jobs in any healthy society.</p>
+                <a href="contact.html" class="btn btn-primary">Get in Touch <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-strip">
+        <div class="container stats-grid">
+            <div class="stat-item" data-aos="zoom-in">
+                <i class="fas fa-newspaper"></i>
+                <div><h3 data-count="12480">0</h3><p>Articles Published</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-users"></i>
+                <div><h3 data-count="2400000">0</h3><p>Monthly Readers</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-globe"></i>
+                <div><h3 data-count="86">0</h3><p>Countries Reached</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-award"></i>
+                <div><h3 data-count="142">0</h3><p>Awards Won</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header" style="justify-content:center; text-align:center; flex-direction:column; border-bottom:0;" data-aos="fade-up">
+                <h2 style="font-size:32px;">What We Stand For</h2>
+                <p style="color:var(--text-soft); max-width:600px; margin:8px auto 0;">Four principles guide every story, every assignment and every editorial decision we make.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card" data-aos="zoom-in">
+                    <div class="value-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Independence</h3>
+                    <p>No hidden owners. No advertiser veto. Every story is judged on the strength of its reporting alone.</p>
+                </div>
+                <div class="value-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="value-icon"><i class="fas fa-magnifying-glass"></i></div>
+                    <h3>Accuracy</h3>
+                    <p>Every claim is checked. Every source is verified. Corrections are made openly and prominently when we get it wrong.</p>
+                </div>
+                <div class="value-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="value-icon"><i class="fas fa-scale-balanced"></i></div>
+                    <h3>Fairness</h3>
+                    <p>We give every subject of our reporting the chance to respond, and we present the full picture — even when it complicates the story.</p>
+                </div>
+                <div class="value-card" data-aos="zoom-in">
+                    <div class="value-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Public Service</h3>
+                    <p>Journalism is a public good. We measure our success by the value we add to our readers' lives and their communities.</p>
+                </div>
+                <div class="value-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="value-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Transparency</h3>
+                    <p>How we work, who we are, how we're funded — it's all on the record, because trust has to be earned every day.</p>
+                </div>
+                <div class="value-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Curiosity</h3>
+                    <p>The best stories start with a good question. We hire reporters who can't stop asking them and editors who push them to dig further.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header" style="justify-content:center; text-align:center; flex-direction:column; border-bottom:0;" data-aos="fade-up">
+                <h2 style="font-size:32px;">Meet the Editors</h2>
+                <p style="color:var(--text-soft); max-width:600px; margin:8px auto 0;">A small group of reporters who care, deeply, about getting the story right.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Sarah Mitchell</h4>
+                        <span>Editor in Chief</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>James Carter</h4>
+                        <span>Tech Correspondent</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Sofia Patel</h4>
+                        <span>Politics Editor</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Marco Silva</h4>
+                        <span>Sports Editor</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Aiko Tanaka</h4>
+                        <span>Business Editor</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Daniel Reyes</h4>
+                        <span>Entertainment</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Linda Wong</h4>
+                        <span>Markets Reporter</span>
+                    </div>
+                </div>
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-photo">
+                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80" alt="" />
+                        <div class="team-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Aria Khan</h4>
+                        <span>Science Writer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2 data-aos="fade-up">Join 2.4 million readers who start their day with us</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Free, daily, in your inbox. The day's biggest stories, distilled into a five-minute read.</p>
+            <a href="#" class="btn" data-aos="fade-up" data-aos-delay="200">Subscribe Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo logo-light">
+                    <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                    <span class="logo-text">News<span>Hub</span></span>
+                </a>
+                <p>NewsHub is a modern independent newsroom delivering trusted reporting on the stories that shape our world.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Sections</h4>
+                <ul>
+                    <li><a href="category.html">Politics</a></li>
+                    <li><a href="category.html">Business</a></li>
+                    <li><a href="category.html">Technology</a></li>
+                    <li><a href="category.html">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Advertise</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Recent Posts</h4>
+                <ul class="footer-posts">
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">The AI revolution is rewriting industries</a><small>Jun 2, 2026</small></div></li>
+                    <li><a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/></a><div><a href="article.html">Historic climate accord signed</a><small>Jun 1, 2026</small></div></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 NewsHub Media. All rights reserved.</p>
+                <ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#">Cookies</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NewsHub — Your trusted source for breaking news, politics, tech, sports, entertainment, business and more." />
+    <title>NewsHub — Breaking News, Politics, Tech, Sports & More</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+    <!-- ===== PAGE LOADER ===== -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-inner">
+            <div class="loader-circle"></div>
+            <div class="loader-logo">News<span>Hub</span></div>
+        </div>
+    </div>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span class="top-date"><i class="far fa-calendar-alt"></i> <span id="todayDate">Loading...</span></span>
+                <span class="top-weather"><i class="fas fa-cloud-sun"></i> New York 24°C</span>
+            </div>
+            <div class="top-bar-center">
+                <div class="ticker">
+                    <span class="ticker-label"><i class="fas fa-bolt"></i> Breaking</span>
+                    <div class="ticker-wrap">
+                        <ul class="ticker-list">
+                            <li>Markets hit record high as tech rally extends into a fourth week</li>
+                            <li>Climate summit ends with a historic pledge from 47 nations</li>
+                            <li>NASA confirms second water plume on Europa, mission expanded</li>
+                            <li>Champions League final to be hosted in Istanbul next June</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="top-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                <span class="logo-text">News<span>Hub</span></span>
+            </a>
+            <a href="#" class="header-banner" aria-label="Sponsored banner">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="Advertisement" />
+            </a>
+        </div>
+    </header>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container nav-inner">
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li class="has-dropdown">
+                    <a href="category.html">Politics <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="category.html">World</a></li>
+                        <li><a href="category.html">Elections</a></li>
+                        <li><a href="category.html">Policy</a></li>
+                        <li><a href="category.html">Opinion</a></li>
+                    </ul>
+                </li>
+                <li class="has-dropdown">
+                    <a href="category.html">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="category.html">Markets</a></li>
+                        <li><a href="category.html">Startups</a></li>
+                        <li><a href="category.html">Economy</a></li>
+                        <li><a href="category.html">Crypto</a></li>
+                    </ul>
+                </li>
+                <li><a href="category.html">Technology</a></li>
+                <li><a href="category.html">Sports</a></li>
+                <li><a href="category.html">Entertainment</a></li>
+                <li><a href="category.html">Lifestyle</a></li>
+                <li><a href="category.html">Travel</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn theme-btn" id="themeBtn" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+                <a href="#" class="icon-btn subscribe-btn"><i class="far fa-bell"></i> Subscribe</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== SEARCH OVERLAY ===== -->
+    <div class="search-overlay" id="searchOverlay">
+        <button class="search-close" id="searchClose" aria-label="Close search"><i class="fas fa-times"></i></button>
+        <div class="search-box" data-aos="zoom-in">
+            <h2>What are you looking for?</h2>
+            <form>
+                <input type="text" placeholder="Type keywords and hit enter..." autocomplete="off" />
+                <button type="submit"><i class="fas fa-search"></i></button>
+            </form>
+            <div class="search-tags">
+                <span>Popular:</span>
+                <a href="#">Elections</a>
+                <a href="#">AI</a>
+                <a href="#">Climate</a>
+                <a href="#">Bitcoin</a>
+                <a href="#">SpaceX</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HERO SLIDER ===== -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Big slider -->
+                <div class="hero-slider swiper" data-aos="fade-up">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80');">
+                            <div class="hero-overlay"></div>
+                            <div class="hero-content">
+                                <span class="badge badge-tech">Technology</span>
+                                <h1>The AI revolution is rewriting how every industry works in 2026</h1>
+                                <p>From healthcare to logistics, intelligent agents are quietly replacing legacy workflows — here's what leaders are doing about it.</p>
+                                <div class="hero-meta">
+                                    <span><i class="far fa-user"></i> by James Carter</span>
+                                    <span><i class="far fa-clock"></i> 12 min read</span>
+                                    <span><i class="far fa-comment"></i> 412</span>
+                                </div>
+                                <a href="article.html" class="btn btn-primary">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1400&q=80');">
+                            <div class="hero-overlay"></div>
+                            <div class="hero-content">
+                                <span class="badge badge-politics">Politics</span>
+                                <h1>Historic climate accord signed by 47 nations after marathon talks</h1>
+                                <p>World leaders pledge net-zero pathways by 2040, marking the most ambitious agreement of the decade.</p>
+                                <div class="hero-meta">
+                                    <span><i class="far fa-user"></i> by Sofia Patel</span>
+                                    <span><i class="far fa-clock"></i> 9 min read</span>
+                                    <span><i class="far fa-comment"></i> 286</span>
+                                </div>
+                                <a href="article.html" class="btn btn-primary">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1400&q=80');">
+                            <div class="hero-overlay"></div>
+                            <div class="hero-content">
+                                <span class="badge badge-sports">Sports</span>
+                                <h1>Champions League final delivers a night that will be talked about for years</h1>
+                                <p>An extra-time winner, a controversial VAR call, and a manager in tears — it had everything.</p>
+                                <div class="hero-meta">
+                                    <span><i class="far fa-user"></i> by Marco Silva</span>
+                                    <span><i class="far fa-clock"></i> 7 min read</span>
+                                    <span><i class="far fa-comment"></i> 1.2K</span>
+                                </div>
+                                <a href="article.html" class="btn btn-primary">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1400&q=80');">
+                            <div class="hero-overlay"></div>
+                            <div class="hero-content">
+                                <span class="badge badge-business">Business</span>
+                                <h1>Markets hit record high as a fourth straight week of tech rally extends</h1>
+                                <p>Analysts say the surge is fueled by strong earnings, AI capex, and softening inflation data.</p>
+                                <div class="hero-meta">
+                                    <span><i class="far fa-user"></i> by Linda Wong</span>
+                                    <span><i class="far fa-clock"></i> 6 min read</span>
+                                    <span><i class="far fa-comment"></i> 198</span>
+                                </div>
+                                <a href="article.html" class="btn btn-primary">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+
+                <!-- Side cards -->
+                <div class="hero-side">
+                    <a href="article.html" class="hero-side-card" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80');" data-aos="fade-left">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-side-content">
+                            <span class="badge badge-business">Business</span>
+                            <h3>Why Q4 earnings could surprise everyone again</h3>
+                            <small><i class="far fa-clock"></i> 5 hours ago</small>
+                        </div>
+                    </a>
+                    <a href="article.html" class="hero-side-card" style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80');" data-aos="fade-left" data-aos-delay="100">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-side-content">
+                            <span class="badge badge-tech">Technology</span>
+                            <h3>Quantum chips just crossed an unexpected threshold</h3>
+                            <small><i class="far fa-clock"></i> 8 hours ago</small>
+                        </div>
+                    </a>
+                    <a href="article.html" class="hero-side-card" style="background-image: url('https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=800&q=80');" data-aos="fade-left" data-aos-delay="200">
+                        <div class="hero-overlay"></div>
+                        <div class="hero-side-content">
+                            <span class="badge badge-tech">Gadgets</span>
+                            <h3>The best laptops of 2026 — tested for real-world work</h3>
+                            <small><i class="far fa-clock"></i> 1 day ago</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS STRIP ===== -->
+    <section class="stats-strip">
+        <div class="container stats-grid">
+            <div class="stat-item" data-aos="zoom-in">
+                <i class="fas fa-newspaper"></i>
+                <div><h3 data-count="12480">0</h3><p>Articles Published</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-users"></i>
+                <div><h3 data-count="2400000">0</h3><p>Monthly Readers</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-globe"></i>
+                <div><h3 data-count="86">0</h3><p>Countries Reached</p></div>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-award"></i>
+                <div><h3 data-count="142">0</h3><p>Awards Won</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+        <div class="container content-grid">
+
+            <!-- ===== LEFT (POSTS) ===== -->
+            <div class="content-main">
+
+                <!-- Latest News -->
+                <section class="section">
+                    <div class="section-header" data-aos="fade-right">
+                        <h2><span class="bar"></span> Latest News</h2>
+                        <a href="category.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <article class="post-large" data-aos="fade-up">
+                        <a href="article.html" class="post-thumb">
+                            <img src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?auto=format&fit=crop&w=900&q=80" alt="Latest news" />
+                            <span class="post-badge badge-tech">Technology</span>
+                        </a>
+                        <div class="post-body">
+                            <div class="post-meta">
+                                <span><i class="far fa-user"></i> James Carter</span>
+                                <span><i class="far fa-calendar"></i> Jun 2, 2026</span>
+                                <span><i class="far fa-comment"></i> 86 Comments</span>
+                            </div>
+                            <h2><a href="article.html">Inside the new era of personal computing: AI agents that actually finish your work</a></h2>
+                            <p>For decades the personal computer has waited for you to act. A new wave of always-on, multi-step AI agents is finally inverting that relationship — quietly handling meetings, expenses, research, code reviews and even taxes…</p>
+                            <a href="article.html" class="read-more">Continue Reading <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <div class="post-grid-2">
+                        <article class="post-card" data-aos="fade-up">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=700&q=80" alt="News" />
+                                <span class="post-badge badge-politics">Politics</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar"></i> Jun 2, 2026</span>
+                                    <span><i class="far fa-comment"></i> 24</span>
+                                </div>
+                                <h3><a href="article.html">Senate passes sweeping data-privacy bill in rare bipartisan vote</a></h3>
+                                <p>The bill, two years in the making, gives consumers stronger control over their personal data and limits cross-app tracking…</p>
+                            </div>
+                        </article>
+
+                        <article class="post-card" data-aos="fade-up" data-aos-delay="100">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="News" />
+                                <span class="post-badge badge-sports">Sports</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar"></i> Jun 1, 2026</span>
+                                    <span><i class="far fa-comment"></i> 312</span>
+                                </div>
+                                <h3><a href="article.html">Underdog story of the season: how a tiny club shocked the giants</a></h3>
+                                <p>With a wage bill a fraction of their rivals, they pressed, ran and believed their way into the semi-finals…</p>
+                            </div>
+                        </article>
+
+                        <article class="post-card" data-aos="fade-up">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="News" />
+                                <span class="post-badge badge-tech">Technology</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar"></i> Jun 1, 2026</span>
+                                    <span><i class="far fa-comment"></i> 58</span>
+                                </div>
+                                <h3><a href="article.html">A first look at the foldable laptop that wants to replace your tablet</a></h3>
+                                <p>Hands-on with a device that promises one screen for everything — and almost delivers on the promise…</p>
+                            </div>
+                        </article>
+
+                        <article class="post-card" data-aos="fade-up" data-aos-delay="100">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="News" />
+                                <span class="post-badge badge-lifestyle">Lifestyle</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta">
+                                    <span><i class="far fa-calendar"></i> May 31, 2026</span>
+                                    <span><i class="far fa-comment"></i> 41</span>
+                                </div>
+                                <h3><a href="article.html">The 4-day work week experiment that everyone wants to copy</a></h3>
+                                <p>One year later, the companies that tried it are sharing the numbers — and reluctantly answering the hard questions…</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- ===== TECH ZONE (gradient block) ===== -->
+                <section class="section block-zone block-tech" data-aos="fade-up">
+                    <div class="block-zone-header">
+                        <h2><i class="fas fa-microchip"></i> Tech Zone</h2>
+                        <a href="category.html">All Tech News <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="zone-grid">
+                        <article class="zone-feature">
+                            <a href="article.html" class="zone-thumb">
+                                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80" alt="Tech feature" />
+                            </a>
+                            <div class="zone-body">
+                                <span class="badge badge-tech">Featured</span>
+                                <h3><a href="article.html">The next generation of smart glasses is finally here — and it's invisible</a></h3>
+                                <p>We tested the new contact-lens style display from three different startups for a month. Here's what surprised us.</p>
+                                <div class="post-meta">
+                                    <span><i class="far fa-user"></i> Aria Khan</span>
+                                    <span><i class="far fa-clock"></i> 8 min read</span>
+                                </div>
+                            </div>
+                        </article>
+                        <ul class="zone-list">
+                            <li>
+                                <a href="article.html"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&q=80" alt="" /></a>
+                                <div>
+                                    <h4><a href="article.html">Why "small models" suddenly beat the giants on real-world tasks</a></h4>
+                                    <small><i class="far fa-clock"></i> 2 hours ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="" /></a>
+                                <div>
+                                    <h4><a href="article.html">Inside the new chip that quietly powers half your apps</a></h4>
+                                    <small><i class="far fa-clock"></i> 5 hours ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="article.html"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80" alt="" /></a>
+                                <div>
+                                    <h4><a href="article.html">The browser war is back — and this time it's about AI</a></h4>
+                                    <small><i class="far fa-clock"></i> 9 hours ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="article.html"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=80" alt="" /></a>
+                                <div>
+                                    <h4><a href="article.html">How home robotics finally crossed the "useful" threshold</a></h4>
+                                    <small><i class="far fa-clock"></i> 1 day ago</small>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- ===== VIDEO BLOCK ===== -->
+                <section class="section video-block" data-aos="zoom-in-up">
+                    <div class="video-bg" style="background-image:url('https://images.unsplash.com/photo-1492321936769-b49830bc1d1e?auto=format&fit=crop&w=1600&q=80')">
+                        <div class="video-overlay"></div>
+                        <div class="video-content">
+                            <button class="video-play" aria-label="Play video"><i class="fas fa-play"></i><span class="pulse"></span></button>
+                            <span class="badge badge-tech">Documentary</span>
+                            <h2>Inside the world's first AI-only newsroom — a 24 hour film</h2>
+                            <p>What happens when no human writes the front page? We spent a day inside the experiment that's dividing the industry.</p>
+                            <div class="video-meta">
+                                <span><i class="far fa-clock"></i> 42 min</span>
+                                <span><i class="far fa-eye"></i> 2.4M views</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ===== SPORTS ZONE ===== -->
+                <section class="section block-zone block-sports" data-aos="fade-up">
+                    <div class="block-zone-header">
+                        <h2><i class="fas fa-futbol"></i> Sports Today</h2>
+                        <a href="category.html">All Sports <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="sports-grid">
+                        <article class="sport-card" data-aos="fade-up">
+                            <a href="article.html"><img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=700&q=80" alt="" /></a>
+                            <div class="sport-body">
+                                <span class="badge badge-sports">Football</span>
+                                <h3><a href="article.html">Final-day drama decides the title in the most chaotic season yet</a></h3>
+                                <small><i class="far fa-clock"></i> 3 hours ago</small>
+                            </div>
+                        </article>
+                        <article class="sport-card" data-aos="fade-up" data-aos-delay="100">
+                            <a href="article.html"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="" /></a>
+                            <div class="sport-body">
+                                <span class="badge badge-sports">Basketball</span>
+                                <h3><a href="article.html">Rookie of the year contender drops 50 in playoff debut</a></h3>
+                                <small><i class="far fa-clock"></i> 6 hours ago</small>
+                            </div>
+                        </article>
+                        <article class="sport-card" data-aos="fade-up" data-aos-delay="200">
+                            <a href="article.html"><img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=700&q=80" alt="" /></a>
+                            <div class="sport-body">
+                                <span class="badge badge-sports">Tennis</span>
+                                <h3><a href="article.html">Comeback of a decade: from injury return to grand slam in 14 months</a></h3>
+                                <small><i class="far fa-clock"></i> 10 hours ago</small>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- ===== ENTERTAINMENT MOSAIC ===== -->
+                <section class="section block-zone block-entertainment" data-aos="fade-up">
+                    <div class="block-zone-header">
+                        <h2><i class="fas fa-film"></i> Entertainment</h2>
+                        <a href="category.html">All Stories <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="mosaic-grid">
+                        <a href="article.html" class="mosaic-item m1" style="background-image:url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80')">
+                            <div class="hero-overlay"></div>
+                            <div class="mosaic-text">
+                                <span class="badge badge-ent">Cinema</span>
+                                <h3>The summer blockbuster that no one saw coming</h3>
+                            </div>
+                        </a>
+                        <a href="article.html" class="mosaic-item m2" style="background-image:url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=600&q=80')">
+                            <div class="hero-overlay"></div>
+                            <div class="mosaic-text">
+                                <span class="badge badge-ent">Music</span>
+                                <h4>Album of the year? Three weeks in and critics agree</h4>
+                            </div>
+                        </a>
+                        <a href="article.html" class="mosaic-item m3" style="background-image:url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=600&q=80')">
+                            <div class="hero-overlay"></div>
+                            <div class="mosaic-text">
+                                <span class="badge badge-ent">Festivals</span>
+                                <h4>How festivals quietly became year-round culture hubs</h4>
+                            </div>
+                        </a>
+                        <a href="article.html" class="mosaic-item m4" style="background-image:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80')">
+                            <div class="hero-overlay"></div>
+                            <div class="mosaic-text">
+                                <span class="badge badge-ent">Streaming</span>
+                                <h4>The streaming war's next front: live sports</h4>
+                            </div>
+                        </a>
+                        <a href="article.html" class="mosaic-item m5" style="background-image:url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80')">
+                            <div class="hero-overlay"></div>
+                            <div class="mosaic-text">
+                                <span class="badge badge-ent">TV</span>
+                                <h4>The five shows everyone will be talking about next month</h4>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- ===== LIFESTYLE & TRAVEL ===== -->
+                <section class="section two-col-zones">
+                    <div class="zone-half" data-aos="fade-right">
+                        <div class="block-zone-header">
+                            <h2><i class="fas fa-heart"></i> Lifestyle</h2>
+                            <a href="category.html">More</a>
+                        </div>
+                        <article class="post-card">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="" />
+                                <span class="post-badge badge-lifestyle">Wellness</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta"><span><i class="far fa-calendar"></i> Jun 2, 2026</span></div>
+                                <h3><a href="article.html">The morning routine that productivity experts actually keep</a></h3>
+                                <p>We surveyed 200 high-performers about what they really do before 9am — almost none of it is what you'd expect.</p>
+                            </div>
+                        </article>
+                        <ul class="mini-list">
+                            <li><a href="article.html">Five habits that quietly drain your energy every day</a><small>2 days ago</small></li>
+                            <li><a href="article.html">Why "slow living" became the loudest lifestyle trend of the year</a><small>3 days ago</small></li>
+                            <li><a href="article.html">The minimalist kitchen — what to keep and what to toss</a><small>4 days ago</small></li>
+                        </ul>
+                    </div>
+                    <div class="zone-half" data-aos="fade-left">
+                        <div class="block-zone-header">
+                            <h2><i class="fas fa-plane"></i> Travel</h2>
+                            <a href="category.html">More</a>
+                        </div>
+                        <article class="post-card">
+                            <a href="article.html" class="post-thumb">
+                                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=700&q=80" alt="" />
+                                <span class="post-badge badge-travel">Destinations</span>
+                            </a>
+                            <div class="post-body">
+                                <div class="post-meta"><span><i class="far fa-calendar"></i> Jun 1, 2026</span></div>
+                                <h3><a href="article.html">10 hidden destinations that will define travel in 2026</a></h3>
+                                <p>From a forgotten valley in the Balkans to a Pacific island that just reopened, these places are not on the usual lists.</p>
+                            </div>
+                        </article>
+                        <ul class="mini-list">
+                            <li><a href="article.html">How to plan a 3-week trip on a 1-week budget</a><small>1 day ago</small></li>
+                            <li><a href="article.html">The new wave of slow trains making travel beautiful again</a><small>2 days ago</small></li>
+                            <li><a href="article.html">Best food cities of 2026 — ranked by 40 chefs</a><small>5 days ago</small></li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- ===== SIDEBAR ===== -->
+            <aside class="sidebar">
+                <!-- Author -->
+                <div class="widget widget-author" data-aos="fade-left">
+                    <h3 class="widget-title"><span class="bar"></span> About Editor</h3>
+                    <div class="author-card">
+                        <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=300&q=80" alt="Editor" />
+                        <h4>Sarah Mitchell</h4>
+                        <span>Editor in Chief</span>
+                        <p>Award winning journalist with 14+ years covering tech, policy and the people building the future.</p>
+                        <div class="author-socials">
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trending tabs -->
+                <div class="widget widget-tabs" data-aos="fade-left" data-aos-delay="100">
+                    <h3 class="widget-title"><span class="bar"></span> Trending</h3>
+                    <div class="tabs-head">
+                        <button class="tab-btn active" data-tab="popular">Popular</button>
+                        <button class="tab-btn" data-tab="recent">Recent</button>
+                        <button class="tab-btn" data-tab="comments">Comments</button>
+                    </div>
+                    <div class="tabs-body">
+                        <div class="tab-pane active" id="popular">
+                            <ol class="rank-list">
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>How quiet AI is rewriting customer support</h5><small>2.4K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The climate accord — what it actually means</h5><small>1.9K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>How a tiny club outsmarted the giants</h5><small>1.4K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Markets at record high — analysts react</h5><small>1.1K views</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The blockbuster nobody predicted</h5><small>980 views</small></div></a></li>
+                            </ol>
+                        </div>
+                        <div class="tab-pane" id="recent">
+                            <ol class="rank-list">
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The morning routine experts actually keep</h5><small>20 min ago</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>10 hidden travel destinations for 2026</h5><small>1 hour ago</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Senate passes new privacy bill</h5><small>3 hours ago</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Quantum chips cross a new threshold</h5><small>5 hours ago</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The underdog story of the season</h5><small>7 hours ago</small></div></a></li>
+                            </ol>
+                        </div>
+                        <div class="tab-pane" id="comments">
+                            <ol class="rank-list">
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Smart glasses, finally invisible</h5><small>312 comments</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>The 4-day week experiment everyone copies</h5><small>286 comments</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Rookie of the year drops 50</h5><small>241 comments</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Album of the year — three weeks in</h5><small>198 comments</small></div></a></li>
+                                <li><a href="article.html"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=200&q=70" alt=""/><div><h5>Festivals become year-round culture</h5><small>164 comments</small></div></a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ad widget -->
+                <div class="widget widget-ad" data-aos="fade-left" data-aos-delay="150">
+                    <a href="#">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=80" alt="Advertisement" />
+                        <span class="ad-label">Advertisement</span>
+                    </a>
+                </div>
+
+                <!-- Categories -->
+                <div class="widget widget-cats" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="widget-title"><span class="bar"></span> Categories</h3>
+                    <ul class="cat-list">
+                        <li><a href="category.html"><i class="fas fa-microchip"></i> Technology <span>248</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-landmark"></i> Politics <span>186</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-chart-line"></i> Business <span>172</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-futbol"></i> Sports <span>312</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-film"></i> Entertainment <span>205</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-heart"></i> Lifestyle <span>148</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-plane"></i> Travel <span>92</span></a></li>
+                        <li><a href="category.html"><i class="fas fa-utensils"></i> Food <span>76</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="widget widget-newsletter" data-aos="fade-left" data-aos-delay="250">
+                    <div class="newsletter-icon"><i class="far fa-envelope-open"></i></div>
+                    <h3>Stay in the loop</h3>
+                    <p>Get the day's biggest stories, straight to your inbox every morning.</p>
+                    <form>
+                        <input type="email" placeholder="Your email address" required />
+                        <button type="submit">Subscribe Now <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                    <small>No spam. Unsubscribe anytime.</small>
+                </div>
+
+                <!-- Social counter -->
+                <div class="widget widget-social" data-aos="fade-left" data-aos-delay="300">
+                    <h3 class="widget-title"><span class="bar"></span> Follow Us</h3>
+                    <div class="social-grid">
+                        <a href="#" class="social-tile sc-fb"><i class="fab fa-facebook-f"></i><strong>184K</strong><span>Fans</span></a>
+                        <a href="#" class="social-tile sc-tw"><i class="fab fa-twitter"></i><strong>96K</strong><span>Followers</span></a>
+                        <a href="#" class="social-tile sc-ig"><i class="fab fa-instagram"></i><strong>250K</strong><span>Followers</span></a>
+                        <a href="#" class="social-tile sc-yt"><i class="fab fa-youtube"></i><strong>72K</strong><span>Subscribers</span></a>
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                <div class="widget widget-tags" data-aos="fade-left" data-aos-delay="350">
+                    <h3 class="widget-title"><span class="bar"></span> Trending Tags</h3>
+                    <div class="tag-cloud">
+                        <a href="#">AI</a><a href="#">Climate</a><a href="#">SpaceX</a>
+                        <a href="#">Elections</a><a href="#">Crypto</a><a href="#">Football</a>
+                        <a href="#">Movies</a><a href="#">Travel</a><a href="#">Health</a>
+                        <a href="#">Startup</a><a href="#">Markets</a><a href="#">Food</a>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- ===== INSTAGRAM STRIP ===== -->
+    <section class="insta-strip">
+        <div class="insta-overlay"></div>
+        <div class="insta-header" data-aos="fade-up">
+            <span><i class="fab fa-instagram"></i> @NewsHubOfficial</span>
+            <h2>Follow us on Instagram</h2>
+        </div>
+        <div class="insta-grid">
+            <a href="#"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+            <a href="#"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=400&q=70" alt="" /><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col" data-aos="fade-up">
+                <a href="index.html" class="logo logo-light">
+                    <span class="logo-mark"><i class="fas fa-newspaper"></i></span>
+                    <span class="logo-text">News<span>Hub</span></span>
+                </a>
+                <p>NewsHub is a modern independent newsroom delivering trusted reporting on the stories that shape our world.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <h4>Sections</h4>
+                <ul>
+                    <li><a href="category.html">Politics</a></li>
+                    <li><a href="category.html">Business</a></li>
+                    <li><a href="category.html">Technology</a></li>
+                    <li><a href="category.html">Sports</a></li>
+                    <li><a href="category.html">Entertainment</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Advertise</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                <h4>Recent Posts</h4>
+                <ul class="footer-posts">
+                    <li>
+                        <a href="article.html"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70" alt=""/></a>
+                        <div><a href="article.html">The AI revolution is rewriting industries</a><small>Jun 2, 2026</small></div>
+                    </li>
+                    <li>
+                        <a href="article.html"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=200&q=70" alt=""/></a>
+                        <div><a href="article.html">Historic climate accord signed</a><small>Jun 1, 2026</small></div>
+                    </li>
+                    <li>
+                        <a href="article.html"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=200&q=70" alt=""/></a>
+                        <div><a href="article.html">Champions League final delivers chaos</a><small>May 31, 2026</small></div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 NewsHub Media. All rights reserved. Designed with care for readers everywhere.</p>
+                <ul>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCROLL TO TOP ===== -->
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
