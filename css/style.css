@@ -6,14 +6,14 @@
 /* ===== ROOT VARIABLES ===== */
 :root {
     /* brand colors */
-    --primary: #e63946;
-    --primary-dark: #c1121f;
+    --primary: #facc15;
+    --primary-dark: #eab308;
     --secondary: #1d3557;
     --accent: #f1c40f;
 
     /* category colors */
     --c-tech: #3b82f6;
-    --c-politics: #e63946;
+    --c-politics: #facc15;
     --c-business: #16a34a;
     --c-sports: #f59e0b;
     --c-ent: #a855f7;
@@ -204,7 +204,7 @@ body.dark .top-bar { background: #0a0d14; }
     display: inline-flex; align-items: center; justify-content: center;
     border-radius: 12px;
     font-size: 22px;
-    box-shadow: 0 6px 14px rgba(230,57,70,.35);
+    box-shadow: 0 6px 14px rgba(250,204,21,.35);
     transition: transform var(--transition);
 }
 .logo:hover .logo-mark { transform: rotate(-8deg) scale(1.05); }
@@ -418,12 +418,12 @@ body.dark .top-bar { background: #0a0d14; }
 }
 .btn-primary {
     background: var(--primary); color: #fff;
-    box-shadow: 0 8px 20px rgba(230,57,70,.35);
+    box-shadow: 0 8px 20px rgba(250,204,21,.35);
 }
 .btn-primary:hover {
     background: var(--primary-dark); color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 12px 28px rgba(230,57,70,.45);
+    box-shadow: 0 12px 28px rgba(250,204,21,.45);
 }
 .btn-primary i { transition: transform var(--transition); }
 .btn-primary:hover i { transform: translateX(4px); }
@@ -791,7 +791,7 @@ body.dark .stats-strip { background: linear-gradient(135deg, #0a0d14, #161922); 
 }
 .video-overlay {
     position: absolute; inset: 0;
-    background: linear-gradient(135deg, rgba(29,53,87,.85), rgba(230,57,70,.7));
+    background: linear-gradient(135deg, rgba(29,53,87,.85), rgba(250,204,21,.7));
 }
 .video-content { position: relative; z-index: 2; color: #fff; max-width: 680px; }
 .video-content h2 { color: #fff; font-size: clamp(22px, 2.6vw, 32px); margin: 18px 0 14px; line-height: 1.2; }
@@ -1282,7 +1282,7 @@ body.dark .stats-strip { background: linear-gradient(135deg, #0a0d14, #161922); 
     color: #fff;
     font-size: 16px;
     display: inline-flex; align-items: center; justify-content: center;
-    box-shadow: 0 10px 24px rgba(230,57,70,.4);
+    box-shadow: 0 10px 24px rgba(250,204,21,.4);
     z-index: 800;
     opacity: 0; visibility: hidden;
     transform: translateY(20px);
@@ -1346,7 +1346,7 @@ body.dark .page-hero { background: linear-gradient(135deg, #0a0d14, #161922); }
     border-color: var(--primary);
     color: #fff;
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(230,57,70,.3);
+    box-shadow: 0 6px 16px rgba(250,204,21,.3);
 }
 
 /* ===== PAGINATION ===== */
