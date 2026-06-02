@@ -1,5 +1,5 @@
 /* ============================================
-   NewsHub — Main JavaScript
+   Jannah — Main JavaScript
 ============================================ */
 
 (function () {
@@ -58,7 +58,7 @@
 
     /* ---------- DARK MODE TOGGLE ---------- */
     const themeBtn = document.getElementById('themeBtn');
-    const savedTheme = localStorage.getItem('newshub-theme');
+    const savedTheme = localStorage.getItem('Jannah-theme');
     if (savedTheme === 'dark') {
         document.body.classList.add('dark');
         if (themeBtn) themeBtn.innerHTML = '<i class="fas fa-sun"></i>';
@@ -68,7 +68,7 @@
             document.body.classList.toggle('dark');
             const isDark = document.body.classList.contains('dark');
             themeBtn.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
-            localStorage.setItem('newshub-theme', isDark ? 'dark' : 'light');
+            localStorage.setItem('Jannah-theme', isDark ? 'dark' : 'light');
         });
     }
 

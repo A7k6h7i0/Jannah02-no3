@@ -1,4 +1,4 @@
-# NewsHub — Modern News & Magazine Website
+# Jannah — Modern News & Magazine Website
 
 A fully responsive, professional news magazine website built with pure HTML, CSS, and JavaScript. Features a modern design with smooth animations, dark mode, and a complete content layout suitable for any news, blog, or magazine publication.
 
